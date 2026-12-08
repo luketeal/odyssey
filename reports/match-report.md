@@ -1,6 +1,6 @@
 # Match report
 
-Generated 2026-12-07T20:52:03.719Z. Fix anything below once in `config/overrides.json`; the fix applies on every future run.
+Generated 2026-12-08T19:37:14.828Z. Fix anything below once in `config/overrides.json`; the fix applies on every future run.
 
 ## Summary
 
@@ -19,6 +19,8 @@ Generated 2026-12-07T20:52:03.719Z. Fix anything below once in `config/overrides
 
 ## Unmatched links
 
+- [oneplace] "Where There's Smoke & The Virtual Kid" https://zcast.swncdn.com/episodes/zcast/adventures-in-odyssey/2026/12-08/1300695/777_2026111943410.mp3
+  - no match for "Where There's Smoke & The Virtual Kid" (closest: "Where There's Smoke" 0.63)
 - [oneplace] "The Eternal Birthday & Bethany's Imaginary Friend" https://zcast.swncdn.com/episodes/zcast/adventures-in-odyssey/2026/12-04/1300693/777_2026111943241.mp3
   - no match for "The Eternal Birthday & Bethany's Imaginary Friend" (closest: "Bethany's Imaginary Friend" 0.66)
 

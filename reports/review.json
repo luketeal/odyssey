@@ -2,6 +2,25 @@
  "items": [
   {
    "kind": "unmatched",
+   "url": "https://zcast.swncdn.com/episodes/zcast/adventures-in-odyssey/2026/12-08/1300695/777_2026111943410.mp3",
+   "title": "Where There's Smoke & The Virtual Kid",
+   "source": "oneplace",
+   "why": "No episode matched this link.",
+   "choices": [
+    {
+     "do": "match",
+     "ep": "aio-431a",
+     "label": "✅ It's Episode 431a: Where There's Smoke"
+    },
+    {
+     "do": "ignore",
+     "label": "🚫 Ignore this link (not an episode)"
+    }
+   ],
+   "n": 1
+  },
+  {
+   "kind": "unmatched",
    "url": "https://zcast.swncdn.com/episodes/zcast/adventures-in-odyssey/2026/12-04/1300693/777_2026111943241.mp3",
    "title": "The Eternal Birthday & Bethany's Imaginary Friend",
    "source": "oneplace",
@@ -17,7 +36,7 @@
      "label": "🚫 Ignore this link (not an episode)"
     }
    ],
-   "n": 1
+   "n": 2
   }
  ]
 }
