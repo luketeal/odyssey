@@ -37,25 +37,6 @@
     }
    ],
    "n": 2
-  },
-  {
-   "kind": "unmatched",
-   "url": "https://zcast.swncdn.com/episodes/zcast/adventures-in-odyssey/2026/12-15/1300701/777_2026111943855.mp3",
-   "title": "The Lyin' Tale & Two Roads",
-   "source": "oneplace",
-   "why": "No episode matched this link.",
-   "choices": [
-    {
-     "do": "match",
-     "ep": "aio-438a",
-     "label": "✅ It's Episode 438a: The Lyin' Tale"
-    },
-    {
-     "do": "ignore",
-     "label": "🚫 Ignore this link (not an episode)"
-    }
-   ],
-   "n": 3
   }
  ]
 }
