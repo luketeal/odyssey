@@ -18,25 +18,6 @@
     }
    ],
    "n": 1
-  },
-  {
-   "kind": "unmatched",
-   "url": "https://zcast.swncdn.com/episodes/zcast/adventures-in-odyssey/2026/12-16/1300702/777_2026111943926.mp3",
-   "title": "What Do You Think? & Idol Minds",
-   "source": "oneplace",
-   "why": "No episode matched this link.",
-   "choices": [
-    {
-     "do": "match",
-     "ep": "aio-441a",
-     "label": "✅ It's Episode 441a: What Do You Think?"
-    },
-    {
-     "do": "ignore",
-     "label": "🚫 Ignore this link (not an episode)"
-    }
-   ],
-   "n": 2
   }
  ]
 }
