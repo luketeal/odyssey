@@ -1,10 +1,10 @@
 # Match report
 
-Generated 2026-12-31T15:24:00.113Z. Fix anything below once in `config/overrides.json`; the fix applies on every future run.
+Generated 2027-01-01T15:53:42.075Z. Fix anything below once in `config/overrides.json`; the fix applies on every future run.
 
 ## Summary
 
-- Catalog episodes: **1086**
+- Catalog episodes: **1087**
 - Episodes with at least one link that is not known to be broken: **511**
 - Episodes whose only links are Internet Archive copies (hidden unless a listener turns that source on): **138**
 - Podcast extras: **470** (0 with broken links)
@@ -15,7 +15,7 @@ Generated 2026-12-31T15:24:00.113Z. Fix anything below once in `config/overrides
 | wayback | 0 | 179 | 0 |
 | focus-legacy | 21 | 106 | 0 |
 | omny | 31 | 0 | 0 |
-| oneplace | 31 | 0 | 0 |
+| oneplace | 32 | 0 | 0 |
 
 ## Unmatched links
 
